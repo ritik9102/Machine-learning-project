@@ -1,0 +1,17 @@
+import pandas as pd
+import matplotlib.pyplot as plt
+
+data = {
+    "date": ["2024-01-01","2024-01-02","2024-01-03","2024-01-04"],
+    "price": [150, 152, 148, 155]
+}
+
+df = pd.DataFrame(data)
+
+df["date"] = pd.to_datetime(df["date"])
+plt.plot(df["date"], df["price"], marker='o')
+plt.xlabel("Date")
+plt.ylabel("Price")
+plt.title("Stock Price Trend")
+plt.grid(True)
+plt.show()
